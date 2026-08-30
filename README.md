@@ -7,7 +7,7 @@
 LogiGrit Math の無料数学学習ツールやKindle教材へのリンクをまとめたポータルページです。
 主にRedditのプロフィール（Social links）からの誘導先として使用しています。
 
-## 🌐 サイトURL / Live Site
+## 🌐 URL
 https://logigritlab.github.io/resources/
 
 ## 📂 ファイル構成 / File Structure
